@@ -1,18 +1,28 @@
-let searchBar = document.querySelector('.search_bar_pro');
-let searchPage = document.querySelector('.search_page .row');
+$(function () {
+    let searchBar = document.querySelector('.search_bar_pro');
+    let searchPage = document.querySelector('.search_page .row');
 
-let profile = document.querySelector('#profile');
-let loginPage = document.querySelector('.profile_page');
-let cross = document.querySelector('.cross');
+    let profile = document.querySelector('#profile');
+    let loginPage = document.querySelector('.profile_page');
+    let cross = document.querySelector('.cross');
 
-searchBar.addEventListener('click', function () {
-    searchPage.classList.toggle('active');
-});
+    searchBar.addEventListener('click', function () {
+        searchPage.classList.toggle('active');
+    });
 
-profile.addEventListener('click', function () {
-    loginPage.classList.add('profile_page_active');
-});
+    profile.addEventListener('click', function () {
+        loginPage.classList.add('profile_page_active');
+    });
 
-cross.addEventListener('click', function () {
-    loginPage.classList.remove('profile_page_active');
-});
+    cross.addEventListener('click', function () {
+        loginPage.classList.remove('profile_page_active');
+    });
+
+    /* ===============================   HERO START   ===============================  */
+    $('.present_slider').slick({
+        dots: true,
+        prevArrow: `<span class="left"><iconify-icon icon="ph:arrow-left-bold" width="20" height="20"></iconify-icon></span>`,
+        nextArrow: `<span class="right"><iconify-icon icon="charm:arrow-right" width="20" height="20"></iconify-icon></span>`,
+    });
+    /* ===============================   HERO END   ===============================  */
+})

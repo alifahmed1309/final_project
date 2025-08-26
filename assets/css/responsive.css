@@ -125,6 +125,77 @@
            height: 20px !important;
        }
 
+       /* ===============================   HERO START   ===============================  */
+       #hero {
+           padding: 54px 0 0 0;
+       }
+
+       #hero .row {
+           display: flex;
+           align-items: center;
+           justify-content: center;
+       }
+
+       #hero .offer {
+           position: absolute;
+           right: 6%;
+           top: -5%;
+       }
+
+       #hero .offer {
+           width: 80px;
+           height: 80px;
+       }
+
+       #hero .offer p {
+           margin: 0;
+           font-size: 22px;
+       }
+
+       #hero .offer span {
+           font-size: 12px;
+       }
+
+       #hero .hero_contains {
+           padding: 0;
+           text-align: left;
+       }
+
+       #hero .hero_contains h2 {
+           font-size: 16px;
+           text-align: left;
+           padding-bottom: 15px;
+       }
+
+       #hero .hero_contains h1 {
+           font-size: 40px;
+           text-align: left;
+       }
+
+       #hero .hero_contains p {
+           font-size: 12px;
+           text-align: left;
+           padding: 14px 0 18px;
+       }
+
+       #hero .hero_contains a {
+           display: inline-flex;
+           align-items: center;
+           justify-content: center;
+           font-family: var(--font-family);
+           font-weight: 600;
+           font-size: 16px;
+           line-height: 120%;
+           color: var(--gray-scale-white);
+           background: var(--branding-success);
+           border-radius: 43px;
+           padding: 16px 40px;
+           text-decoration: none;
+       }
+
+       /* ===============================   HERO END   ===============================  */
+
+
        /* ===============================   END   ===============================  */
    }
 
@@ -245,10 +316,11 @@
 
        /* ===============================    MOBILE FOOTER START   ===============================  */
        .footer_box {
+           background: #ffff;
            position: fixed;
            bottom: 0;
            width: 100%;
-           z-index: 2;
+           z-index: 5;
        }
 
        .footer_box .row {
@@ -389,7 +461,7 @@
        }
 
        .search_page .row.active {
-        visibility: visible;
+           visibility: visible;
        }
 
        .search_page .product_card {
@@ -438,6 +510,68 @@
        }
 
        /* ===============================    SEARCH PAGE END   ===============================  */
+
+       /* ===============================   HERO START   ===============================  */
+       #hero {
+           padding: 20px 10px;
+           margin-bottom: 100px;
+       }
+
+       #hero .row {
+           display: flex;
+           align-items: center;
+           justify-content: center;
+       }
+
+       #hero .offer {
+           position: absolute;
+           right: 5%;
+           top: -4%;
+       }
+
+       #hero .offer {
+           width: 80px;
+           height: 80px;
+       }
+
+       #hero .offer p {
+           margin: 0;
+           font-size: 22px;
+       }
+
+       #hero .offer span {
+           font-size: 12px;
+       }
+
+       #hero .hero_contains {
+           padding: 0;
+           text-align: center;
+       }
+
+       #hero .hero_contains h2 {
+           font-size: 14px;
+           text-align: center;
+           margin: 0;
+       }
+
+       #hero .hero_contains h1 {
+           font-size: 36px;
+           text-align: center;
+           margin: 0;
+       }
+
+       #hero .hero_contains p {
+           font-size: 14px;
+           text-align: center;
+           padding: 20px 0 24px;
+       }
+
+       #hero .hero_contains a {
+           font-size: 14px;
+           padding: 12px 32px;
+       }
+
+       /* ===============================   HERO END   ===============================  */
 
 
        /* ===============================   END   ===============================  */

@@ -30,6 +30,11 @@
 	--third-family: "Dancing Script", sans-serif;
 }
 
+@font-face {
+	font-family: "Segoe Script";
+	src: url("/assets/font_family/Segoe Script.ttf") format("truetype");
+}
+
 * {
 	margin: 0;
 	padding: 0;
@@ -373,3 +378,168 @@
 /* ===============================   CATEGORY HEADING END   ===============================  */
 
 
+/* ===============================   HERO START   ===============================  */
+#hero {
+	padding: 54px 0 0 0;
+}
+
+#hero .hero_img {
+	position: relative;
+}
+
+#hero .offer {
+	position: absolute;
+	right: 7%;
+	top: 12%;
+}
+
+#hero .hero_contains h2 {
+	font-family: "Segoe Script";
+	font-weight: 400;
+	font-size: 14px;
+	font-style: italic;
+	line-height: 100%;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	color: var(--branding-success);
+	padding-bottom: 8px;
+	margin: 0;
+}
+
+#hero .hero_contains h1 {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 56px;
+	line-height: 120%;
+	color: var(--gren-gray-scale-900);
+	margin: 0;
+}
+
+#hero .hero_contains p {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 18px;
+	line-height: 150%;
+	color: var(--gren-gray-scale-500);
+	padding: 20px 0 28px;
+}
+
+#hero .hero_contains a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 120%;
+	color: var(--gray-scale-white);
+	background: var(--branding-success);
+	border-radius: 43px;
+	padding: 16px 40px;
+	text-decoration: none;
+}
+
+#hero .hero_contains a:hover {
+	background: transparent;
+	outline: 1px solid var(--branding-success);
+	color: var(--branding-success);
+}
+
+#hero .offer {
+	width: 100px;
+	height: 100px;
+	background: var(--branding-warning);
+	border-radius: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+}
+
+#hero .offer p {
+	margin: 0;
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 32px;
+	line-height: 120%;
+	text-align: center;
+	color: var(--gray-scale-white);
+}
+
+#hero .offer span {
+	font-family: var(--font-family);
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 100%;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	text-align: center;
+	color: var(--gray-scale-white);
+}
+
+
+/* ===============================   HERO END   ===============================  */
+
+/* ===============================   SLICK END   ===============================  */
+.slick-dots {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.slick-dots li {
+	list-style-type: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.slick-dots button {
+	background: var(--gren-gray-scale-200);
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	border: none;
+	outline: none;
+	margin: 0 4px;
+	color: transparent;
+}
+
+.slick-dots .slick-active button {
+	background: var(--branding-success);
+	width: 20px;
+	border-radius: 16px;
+
+}
+
+#hero .left {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	border-radius: 100%;
+	background: var(--gray-scale-white);
+	border: 1px solid var(--gren-gray-scale-100);
+	padding: 16px;
+	left: -70px;
+	top: 50%;
+	transform: translateY(-50%);
+	z-index: 10;
+}
+
+
+#hero .right {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	border-radius: 100%;
+	background: var(--gray-scale-white);
+	border: 1px solid var(--gren-gray-scale-100);
+	padding: 16px;
+	right: -70px;
+	top: 50%;
+	transform: translateY(-50%);
+}
+
+/* ===============================   SLICK END   ===============================  */
