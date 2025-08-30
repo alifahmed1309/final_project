@@ -513,7 +513,11 @@
 
        /* ===============================   HERO START   ===============================  */
        #hero {
-           padding: 20px 10px;
+           padding: 16px 8px;
+       }
+
+       #hero .present_slider {
+           width: 100%;
        }
 
        #hero .row {
@@ -522,15 +526,17 @@
            justify-content: center;
        }
 
-       #hero .offer {
-           position: absolute;
-           right: 5%;
-           top: -4%;
+       #hero .hero_img {
+           margin-left: 22px;
+           margin-bottom: 20px;
        }
 
        #hero .offer {
+           position: absolute;
            width: 80px;
            height: 80px;
+           right: 5%;
+           top: 0%;
        }
 
        #hero .offer p {
@@ -542,15 +548,18 @@
            font-size: 12px;
        }
 
+
        #hero .hero_contains {
            padding: 0;
            text-align: center;
+           margin-left: 22px;
        }
 
        #hero .hero_contains h2 {
            font-size: 14px;
            text-align: center;
            margin: 0;
+           margin-left: 22px;
        }
 
        #hero .hero_contains h1 {
@@ -563,6 +572,7 @@
            font-size: 14px;
            text-align: center;
            padding: 20px 0 24px;
+           margin-left: 8px;
        }
 
        #hero .hero_contains a {
@@ -573,31 +583,57 @@
        /* ===============================   SLICK START   ===============================  */
        .slick-dots {
            margin-top: 20px;
+           margin-right: 25px;
        }
+
+       #hero .left,
+       #hero .right {
+           display: none;
+       }
+
        /* ===============================   SLICK END   ===============================  */
 
 
-           /* ===============================   HERO END   ===============================  */
+       /* ===============================   HERO END   ===============================  */
 
 
-           /* ===============================   END   ===============================  */
+       /* ===============================   FACILITIES BOX START   ===============================  */
+       #facilities_box .box {
+           padding: 40px;
+           background: var(--gray-scale-white);
+           border: 1px solid var(--gray-scale-gray---100);
+           border-radius: 8px;
+           margin: 25px 0;
        }
 
+       /* ===============================   FACILITIES BOX END   ===============================  */
 
 
-
-
-       /* ***************************** MOBILE VERSION ***************************** */
-       @media (max-width: 480px) {
-
-           /* ===============================   START   =============================== */
-
-
-           #search_heading .search_parent {
-               width: 100%;
-               padding-top: 15px;
-               position: relative;
-           }
-
-           /* ===============================   END   ===============================  */
+       /* ===============================   PRODUCT LIST START   ===============================  */
+       #product_list .row h3 {
+           font-size: 40px;
        }
+
+       /* ===============================   PRODUCT LIST END   ===============================  */
+
+       /* ===============================   END   ===============================  */
+   }
+
+
+
+
+
+   /* ***************************** MOBILE VERSION ***************************** */
+   @media (max-width: 480px) {
+
+       /* ===============================   START   =============================== */
+
+
+       #search_heading .search_parent {
+           width: 100%;
+           padding-top: 15px;
+           position: relative;
+       }
+
+       /* ===============================   END   ===============================  */
+   }

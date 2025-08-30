@@ -21,8 +21,17 @@ $(function () {
     /* ===============================   HERO START   ===============================  */
     $('.present_slider').slick({
         dots: true,
+        autoplay: true,
+        autoplaySpeed: 3000,
         prevArrow: `<span class="left"><iconify-icon icon="ph:arrow-left-bold" width="20" height="20"></iconify-icon></span>`,
         nextArrow: `<span class="right"><iconify-icon icon="charm:arrow-right" width="20" height="20"></iconify-icon></span>`,
     });
     /* ===============================   HERO END   ===============================  */
+
+
+    /* ===============================   PRODUCT LIST START   ===============================  */
+    $('.category-button').categoryFilter();
+
+    /* ===============================   PRODUCT LIST END   ===============================  */
+
 })
