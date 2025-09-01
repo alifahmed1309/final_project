@@ -26,12 +26,15 @@ $(function () {
         prevArrow: `<span class="left"><iconify-icon icon="ph:arrow-left-bold" width="20" height="20"></iconify-icon></span>`,
         nextArrow: `<span class="right"><iconify-icon icon="charm:arrow-right" width="20" height="20"></iconify-icon></span>`,
     });
+
     /* ===============================   HERO END   ===============================  */
 
 
     /* ===============================   PRODUCT LIST START   ===============================  */
     $('.category-button').categoryFilter();
 
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+    const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
     /* ===============================   PRODUCT LIST END   ===============================  */
 
 })

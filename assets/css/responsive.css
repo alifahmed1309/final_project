@@ -195,6 +195,13 @@
 
        /* ===============================   HERO END   ===============================  */
 
+       /* ===============================   PRODUCT LIST START   ===============================  */
+       #product_list .category_btn button {
+           padding: 4px 16px;
+           font-size: 15px;
+       }
+
+       /* ===============================   PRODUCT LIST END   ===============================  */
 
        /* ===============================   END   ===============================  */
    }
@@ -598,12 +605,34 @@
 
 
        /* ===============================   FACILITIES BOX START   ===============================  */
+       #product_list .row h3 {
+           font-size: 25px !important;
+           line-height: 130%;
+       }
+
+       #product_list .category_btn {
+           flex-wrap: wrap;
+           /* allow wrapping */
+       }
+
+       #product_list .category_btn button {
+           padding: 4px 12px;
+           font-size: 14px;
+           margin: 4px;
+           /* little spacing when wrapped */
+       }
+
+       #product_list .category_btn button::after {
+           display: none;
+           /* remove divider when wrapped */
+       }
+
        #facilities_box .box {
            padding: 40px;
            background: var(--gray-scale-white);
            border: 1px solid var(--gray-scale-gray---100);
            border-radius: 8px;
-           margin: 25px 0;
+           margin: 23px 0;
        }
 
        /* ===============================   FACILITIES BOX END   ===============================  */
@@ -615,6 +644,10 @@
        }
 
        /* ===============================   PRODUCT LIST END   ===============================  */
+
+       /* ===============================   COUNTDOWN START   ===============================  */
+
+       /* ===============================   COUNTDOWN END   ===============================  */
 
        /* ===============================   END   ===============================  */
    }
@@ -633,6 +666,11 @@
            width: 100%;
            padding-top: 15px;
            position: relative;
+       }
+
+       #product_list .category_btn button {
+           padding: 3px 10px;
+           font-size: 13px;
        }
 
        /* ===============================   END   ===============================  */

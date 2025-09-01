@@ -636,15 +636,14 @@
 	color: var(--gray-scale-gray---900);
 }
 
-#product_list .categories_btn {
+#product_list .category_btn {
 	display: flex;
 	align-items: center;
 	justify-content: center;
 	padding: 24px 0 50px;
 }
 
-
-#product_list .categories_btn button {
+#product_list .category_btn button {
 	border: none;
 	padding: 4px 24px;
 	font-family: var(--font-family);
@@ -656,14 +655,14 @@
 	background: transparent;
 }
 
-#product_list .categories_btn button:hover {
+#product_list .category_btn button:hover {
 	color: var(--branding-success);
 	border-bottom: 2px solid var(--branding-success);
 	box-shadow: 0 2px 0 0 #20b526;
 	background: var(--gren-gray-scale-50);
 }
 
-#product_list .categories_btn button::after {
+#product_list .category_btn button::after {
 	content: '';
 	position: absolute;
 	width: 2px;
@@ -673,17 +672,14 @@
 	top: 3px;
 }
 
-#product_list .categories_btn button:last-child::after {
+#product_list .category_btn button:last-child::after {
 	content: none;
-}
-
-#product_list  .filter_box {
-	padding: 0;
 }
 
 #product_list .filter {
 	border: 1px solid var(--gren-gray-scale-100);
 	background: var(--gray-scale-white);
+	position: relative;
 }
 
 #product_list .filter:hover {
@@ -720,6 +716,10 @@
 	margin-top: 10px;
 }
 
+#product_list .filter .filter_details .star_parents .star:last-child {
+	color: var(--gray-scale-gray---400);
+}
+
 #product_list .filter .filter_details b {
 	font-family: var(--font-family);
 	font-weight: 500;
@@ -746,4 +746,111 @@
 	height: 50px;
 }
 
+#product_list .filter .tip_top {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	transform: translateX(-50%);
+	opacity: 0;
+	transition: 0.5s;
+	visibility: hidden;
+}
+
+#product_list .filter:hover .tip_top {
+	visibility: visible;
+	transform: translateX(0);
+	opacity: 1;
+	transition: 0.5s;
+}
+
+#product_list .filter .discount {
+	position: absolute;
+	top: 10px;
+	left: 10px;
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 150%;
+	color: var(--gray-scale-white);
+	background: var(--branding-error);
+	border-radius: 4px;
+	padding: 3px 8px;
+	transform: translateY(-50%);
+	opacity: 0;
+	transition: 0.5s;
+	visibility: hidden;
+}
+
+#product_list .filter:hover .discount {
+	visibility: visible;
+	transform: translateY(0);
+	opacity: 1;
+	transition: 0.5s;
+}
+
+
+#product_list .filter .tip_top button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 0;
+	width: 45px;
+	height: 45px;
+	background: #ffff;
+	border: 1px solid #CCCC;
+	border-radius: 50%;
+	color: #002603;
+}
+
 /* ===============================   PRODUCT LIST END   ===============================  */
+
+
+/* ===============================   COUNTDOWN START   ===============================  */
+#countdown .contains p {
+	font-family: var(--font-family);
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 100%;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	text-align: center;
+	color: var(--branding-success);
+}
+
+#countdown .contains h2 {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 40px;
+	line-height: 120%;
+	text-align: center;
+	color: var(--gren-gray-scale-900);
+}
+
+#countdown .contains a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--branding-success);
+	border-radius: 43px;
+	padding: 16px 40px;
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 120%;
+	color: var(--gray-scale-white);
+	text-decoration: none;
+}
+
+#countdown .contains a span {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#countdown .contains a:hover {
+	background-color: transparent;
+	border: 1px solid var(--branding-success);
+	color: var(--branding-success);
+}
+
+/* ===============================   COUNTDOWN END   ===============================  */
