@@ -29,6 +29,27 @@ $(function () {
 
     /* ===============================   HERO END   ===============================  */
 
+    /* ===============================   COUNTDOWN START   ===============================  */
+    $("#getting-started")
+        .countdown("2026/01/01", function (event) {
+            $('.day').text(
+                event.strftime('%d')
+            );
+            $('.hour').text(
+                event.strftime('%H')
+            );
+            $('.min').text(
+                event.strftime('%M')
+            );
+            $('.sec').text(
+                event.strftime('%S')
+            );
+            // $(this).text(
+            //     event.strftime('%D days %H:%M:%S')
+            // );
+        });
+    /* ===============================   COUNTDOWN END   ===============================  */
+
 
     /* ===============================   PRODUCT LIST START   ===============================  */
     $('.category-button').categoryFilter();
@@ -37,4 +58,16 @@ $(function () {
     const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
     /* ===============================   PRODUCT LIST END   ===============================  */
 
+
+    /* ===============================   ADVERTISEMENT START   ===============================  */
+    window.addEventListener("load", function () {
+        setTimeout(function () {
+            document.getElementById("advertisment").classList.add("active");
+        }, 1000);
+
+        document.querySelector("#advertisment .cancel").addEventListener("click", function () {
+            document.getElementById("advertisment").classList.remove("active");
+        });
+    });
+    /* ===============================   ADVERTISEMENT END   ===============================  */
 })

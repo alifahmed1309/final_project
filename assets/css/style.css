@@ -634,6 +634,7 @@
 	line-height: 120%;
 	text-align: center;
 	color: var(--gray-scale-gray---900);
+	margin: 0;
 }
 
 #product_list .category_btn {
@@ -641,6 +642,13 @@
 	align-items: center;
 	justify-content: center;
 	padding: 24px 0 50px;
+}
+
+#product_list .category_btn button:hover {
+	color: var(--branding-success);
+	/* border-bottom: 2px solid var(--branding-success); */
+	box-shadow: 0 4px 0 0 #20b526;
+	background: var(--gren-gray-scale-50);
 }
 
 #product_list .category_btn button {
@@ -653,13 +661,6 @@
 	color: var(--gray-scale-gray---500);
 	position: relative;
 	background: transparent;
-}
-
-#product_list .category_btn button:hover {
-	color: var(--branding-success);
-	border-bottom: 2px solid var(--branding-success);
-	box-shadow: 0 2px 0 0 #20b526;
-	background: var(--gren-gray-scale-50);
 }
 
 #product_list .category_btn button::after {
@@ -806,6 +807,16 @@
 
 
 /* ===============================   COUNTDOWN START   ===============================  */
+#countdown {
+	background: var(--gren-gray-scale-50);
+	padding: 80px 0 40px;
+	margin: 40px 0 40px;
+}
+
+#countdown .contains {
+	text-align: center;
+}
+
 #countdown .contains p {
 	font-family: var(--font-family);
 	font-weight: 500;
@@ -824,6 +835,7 @@
 	line-height: 120%;
 	text-align: center;
 	color: var(--gren-gray-scale-900);
+	margin: 0;
 }
 
 #countdown .contains a {
@@ -853,4 +865,215 @@
 	color: var(--branding-success);
 }
 
+#getting-started {
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	padding-top: 24px;
+	padding-bottom: 32px;
+}
+
+#getting-started .box {
+	background: var(--gray-scale-white);
+	border-radius: 6px;
+	padding: 20px 8px;
+	width: 96px;
+	height: 96px;
+	position: relative;
+}
+
+#getting-started .box::after {
+	content: ':';
+	position: absolute;
+	right: -14%;
+	top: 50%;
+	transform: translateY(-50%);
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 150%;
+	text-align: center;
+	color: var(--gren-gray-scale-500);
+}
+
+#getting-started .box:last-child::after {
+	display: none;
+}
+
+
+#getting-started .time {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 32px;
+	line-height: 120%;
+	text-align: center;
+	color: var(--branding-success);
+}
+
+#getting-started div .count_txt {
+	margin: 0;
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 100%;
+	letter-spacing: 0.03em;
+	text-transform: uppercase;
+	text-align: center;
+	color: #618062;
+}
+
 /* ===============================   COUNTDOWN END   ===============================  */
+
+
+/* ===============================   ADVERTISEMENT START  ===============================  */
+#advertisment {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.4);
+	backdrop-filter: blur(6px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 999;
+	display: none;
+}
+
+#advertisment.active {
+	display: flex;
+}
+
+#advertisment .container {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translateX(-50%) translateY(-50%);
+}
+
+
+#advertisment .container .row {
+	background: var(--gray-scale-white);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 20px;
+	margin: 0 auto;
+	border-radius: 8px;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+#advertisment .row>.col-4,
+#advertisment .row>.col-6 {
+	flex: 1;
+}
+
+#advertisment .cancel {
+	position: absolute;
+	top: 20px;
+	right: 36px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: right;
+	padding: 0;
+}
+
+#advertisment .col-4 {
+	max-width: 40%;
+}
+
+
+#advertisment .contains {
+	background: transparent;
+	text-align: center;
+	max-width: 60%;
+}
+
+#advertisment .contains h2 {
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 40px;
+	line-height: 120%;
+	text-align: center;
+	color: var(--gray-scale-gray---900);
+}
+
+#advertisment .contains p {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 150%;
+	text-align: center;
+	color: var(--gray-scale-gray---400);
+}
+
+#advertisment .contains p span {
+	font-weight: 600;
+	line-height: 120%;
+	color: var(--branding-warning);
+}
+
+#advertisment .search {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 80%;
+	max-width: 500px;
+	margin: 0 auto 45px;
+}
+
+#advertisment .search input {
+	flex: 1;
+	min-width: 0;
+}
+
+#advertisment .search input::placeholder {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 150%;
+	color: var(--gray-scale-gray---500);
+}
+
+#advertisment .search input:focus {
+	outline: none;
+	color: var(--gray-scale-gray---500);
+}
+
+
+#advertisment .search input {
+	background: var(--gray-scale-white);
+	border: 1px solid var(--gray-scale-gray---100);
+	border-top-left-radius: 46px;
+	border-bottom-left-radius: 46px;
+	padding: 12px 20px;
+}
+
+#advertisment .search button {
+	background: var(--branding-success);
+	border: none;
+	padding: 15px 20px;
+	border-top-right-radius: 46px;
+	border-bottom-right-radius: 46px;
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: 14px;
+	line-height: 143%;
+	color: var(--gray-scale-white);
+}
+
+#advertisment .checkbox {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#advertisment .checkbox span {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 150%;
+	color: var(--gray-scale-gray---600);
+	margin-left: 6px;
+}
+
+/* ===============================   ADVERTISEMENT END   ===============================  */

@@ -877,16 +877,35 @@
     <section id="countdown">
         <div class="container">
             <div class="row d-md-flex align-items-center justify-content-between">
-                <div class="col-3">
+                <div class="col-3 d-none d-lg-block p-0">
                     <img class="img-fluid" src="./assets/images/countdown_1.png">
                 </div>
                 <div class="contains col-5 p-0">
                     <p>Best Deals</p>
                     <h2>Our Special Products Deal of the Month</h2>
+                    <div id="getting-started">
+                        <div class="box">
+                            <div class="day time"></div>
+                            <p class="count_txt">Days</p>
+                        </div>
+                        <div class="box">
+                            <div class="hour time"></div>
+                            <p class="count_txt">Hours</p>
+                        </div>
+                        <div class="box">
+                            <div class="min time"></div>
+                            <p class="count_txt">Mins</p>
+                        </div>
+                        <div class="box">
+                            <div class="sec time"></div>
+                            <p class="count_txt">Secs</p>
+                        </div>
+
+                    </div>
                     <a href="#">Shop now <span><iconify-icon style="padding-left: 8px;" icon="humbleicons:arrow-right"
                                 width="24" height="24"></iconify-icon></span></a>
                 </div>
-                <div class="col-3">
+                <div class="col-3 d-none d-lg-block p-0">
                     <img class="img-fluid" src="./assets/images/countdown_2.png">
                 </div>
             </div>
@@ -894,6 +913,31 @@
     </section>
     <!-- ===============================   COUNTDOWN END   =============================== -->
 
+    <!-- ===============================   ADVERTISEMENT START   =============================== -->
+    <section id="advertisment">
+        <div class="container">
+            <div class="row">
+                <div class="col-4">
+                    <img class="img-fluid" src="./assets/images/advertisment.png">
+                </div>
+                <div class="contains col-6">
+                    <h2>Subcribe to Our Newsletter</h2>
+                    <p>Subscribe to our newlletter and Save your <span>20% money</span> with discount code today.</p>
+                    <form class="search" action="">
+                        <input type="search" placeholder="Enter your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                    <form class="checkbox" action="">
+                        <input type="checkbox"><span>Do not show this window</span>
+                    </form>
+                </div>
+                <span class="cancel">
+                    <iconify-icon icon="proicons:cancel" width="24" height="24"></iconify-icon>
+                </span>
+            </div>
+        </div>
+    </section>
+    <!-- ===============================   ADVERTISEMENT END   =============================== -->
 
 
 
@@ -909,6 +953,8 @@
     <script src="./assets/js/slick.min.js"></script>
     <!-- FILLTER JS -->
     <script src="./assets/js/category-filter.js"></script>
+    <!-- COUNTDOWN JS -->
+    <script src="./assets/js/jquery.countdown.js"></script>
     <!-- ICONIFY.JS -->
     <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
     <!-- APPS.JS -->

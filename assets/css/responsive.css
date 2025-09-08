@@ -366,10 +366,12 @@
 
        .profile_page {
            width: 100%;
-           height: 100vh;
+           height: 100%;
            backdrop-filter: blur(3px);
-           position: absolute;
+           background: rgba(0, 0, 0, 0.3);
+           position: fixed;
            top: 0;
+           left: 0;
            z-index: 3;
            display: flex;
            align-items: center;
@@ -646,14 +648,94 @@
        /* ===============================   PRODUCT LIST END   ===============================  */
 
        /* ===============================   COUNTDOWN START   ===============================  */
+       #countdown .contains {
+           width: 100%;
+           padding: 0 10px;
+       }
+
+       #countdown .contains p {
+           font-size: 12px;
+       }
+
+       #countdown .contains h2 {
+           font-size: 30px;
+       }
+
+       #countdown .contains a {
+           padding: 12px 24px;
+           font-size: 12px;
+       }
+
+       #getting-started {
+           justify-content: center;
+       }
+
+       #getting-started .box {
+           padding: 15px 16px 25px;
+           width: 60px;
+           height: 60px;
+           margin: 0 10px;
+           position: relative;
+       }
+
+       #getting-started .box::after {
+           display: none;
+       }
+
+       #getting-started .time {
+           font-size: 20px;
+       }
+
+       #getting-started div .count_txt {
+           font-size: 10px;
+
+           /* ===============================   COUNTDOWN END   ===============================  */
+
+           /* ===============================   ADVERTISEMENT START  ===============================  */
+
+           /* ===============================   ADVERTISEMENT END   ===============================  */
+
+
+           /* ===============================   END   ===============================  */
+       }
 
        /* ===============================   COUNTDOWN END   ===============================  */
 
-       /* ===============================   END   ===============================  */
+       /* ===============================   ADVERTISEMENT START   ===============================  */
+       #advertisment .container {
+           width: 90%;
+           max-width: 500px;
+       }
+
+       #advertisment .container .row {
+           flex-direction: column;
+           text-align: center;
+           padding: 20px;
+       }
+
+       #advertisment .col-4 {
+           display: none;
+       }
+
+       #advertisment .contains {
+           max-width: 100%;
+       }
+
+
+       #advertisment .contains h2 {
+           font-size: 28px;
+       }
+
+       #advertisment .contains p {
+           font-size: 14px;
+
+       #advertisment .search {
+           width: 100%;
+           max-width: 100%;
+       }
    }
 
-
-
+   /* ===============================   ADVERTISEMENT END   ===============================  */
 
 
    /* ***************************** MOBILE VERSION ***************************** */
